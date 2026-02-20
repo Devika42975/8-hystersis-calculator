@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto;background:linear-gradient(180deg,#e6f0ff,#f8fbff);height:100vh;display:flex;align-items:center;justify-content:center}
+.calc-wrap{width:380px;padding:28px;border-radius:20px;background:linear-gradient(180deg,#ffffff,#f1f6ff);box-shadow:0 20px 50px rgba(36,59,85,0.12)}
+.brand{font-weight:700;color:#0f172a;letter-spacing:1px;margin-bottom:14px;text-align:center}
+.calculator{border-radius:14px;overflow:hidden}
+.display{background:linear-gradient(180deg,#0f172a,#0b1220);color:#fff;padding:22px 18px;font-size:32px;text-align:right;min-height:60px;display:flex;align-items:center;justify-content:flex-end}
+.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:16px;background:transparent}
+.btn{padding:16px;border-radius:12px;border:none;background:#fff;box-shadow:0 6px 16px rgba(16,24,64,0.06);font-size:18px;font-weight:600;cursor:pointer;transition:all 0.2s ease}
+.btn:hover{box-shadow:0 8px 20px rgba(16,24,64,0.12);transform:translateY(-2px)}
+.btn:active{transform:translateY(0px);box-shadow:0 4px 12px rgba(16,24,64,0.08)}
+.btn.light{background:linear-gradient(180deg,#f3f6ff,#ffffff);color:#20324a}
+.btn.op{background:linear-gradient(180deg,#6c63ff,#4b46f6);color:#fff}
+
+@media (max-width:400px){.calc-wrap{width:92vw;padding:18px}.display{font-size:24px}}
